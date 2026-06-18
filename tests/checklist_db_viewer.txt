@@ -1,0 +1,9 @@
+Does a window open when you press Edit DB?
+Is the complete DB displayed?
+Can only letters be entered in the “material” column?
+Can only floats be entered in the “density” column?
+Is an error window displayed if an incorrect entry is made?
+When closing the window, is it checked whether all fields are filled in and if not, is an error window displayed?
+Does the “Add row” button insert a new row in which the values can be entered?
+Does the “Delete row” button delete the selected row? You will be asked again if you are sure. The order is also adjusted?
+The values are saved?

@@ -1,0 +1,9 @@
+is a window opened?
+is the qtViewer displayed next to other pyqt5 widgets elements?
+Can you only enter floats into the line?
+Does pressing enter calculate a value that is displayed in text?
+Does clicking on a shape in the viewer change its color?
+Is it possible to hover over individual parts in the viewer?
+Is the volume and name of the part printed to the console?
+A filedialog to selecta file appears?
+
